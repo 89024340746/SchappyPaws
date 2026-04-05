@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — Schappy Paws</title>
+    <link rel="stylesheet" href="katalog.css">
+
+</head>
+<body>
+    <!-- Шапка -->
+  <header>
+        <div class="logo">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoGlavnaya\logotip.png" alt="Логотип">
+            <h1>Schappy Paws</h1>
+        </div>
+         <nav>
+             <a href="glavnaya.html">Главная</a>
+            <a href="koshki.html">Кошечки</a>
+            <a href="sobaki.html">Собачки</a>
+            <a href="katalog.html">Каталог</a>
+          
+            <a href="information.html">Информация</a>
+            <a href="pomosh.html">Помощь</a>
+        </nav>
+    </header>
+
+    <!-- Фильтры -->
+    <!-- Фильтры + Кнопка корзины -->
+<section class="filters">
+    <h2>Игрушки для котиков и собачек</h2>
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Собаки и коты</button>
+        <button class="filter-btn" data-filter="dogs">Только собаки</button>
+        <button class="filter-btn" data-filter="cats">Только коты</button>
+    </div>
+    <a href="korzina.html" class="cart-link-btn">Корзина</a>
+</section>
+
+    <!-- Каталог товаров -->
+    <section class="products-grid">
+        <!-- Карточка 1 -->
+        <div class="product-card" data-category="all cats">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\1.png" alt="Интерактивная игрушка мешок">
+            <div class="product-info">
+                <span class="price">Цена: 350₽</span>
+                <h3>Интерактивная игрушка мешок</h3>
+                <p>Идеально подходит для активных игр, развивает интеллект и ловкость питомца.</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 2 -->
+        <div class="product-card" data-category="all cats">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\2.png" alt="Интерактивная игрушка ">
+            <div class="product-info">
+                <span class="price">Цена: 250₽</span>
+                <h3>Интерактивная игрушка мячик</h3>
+                <p>Мячик с пищалкой, привлечет внимание даже самого ленивого кота.</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 3 -->
+        <div class="product-card" data-category="all dogs cats">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\3.png" alt="Мяч">
+            <div class="product-info">
+                <span class="price">Цена: 600₽</span>
+                <h3>Мяч</h3>
+                <p>Удобный мяч для игр на улице или дома. Прочный материал, не порвется при активном использовании.</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 4 -->
+        <div class="product-card" data-category="all dogs">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\4.png" alt="Набор игрушек">
+            <div class="product-info">
+                <span class="price">Цена: 1000₽</span>
+                <h3>Набор игрушек</h3>
+                <p>Включает 5 разных игрушек для собак: мячи, канаты, резиновые кости. Идеально для дрессировки и игр.</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 5 -->
+        <div class="product-card" data-category="all dogs cats">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\5.png" alt="Когтеточка">
+            <div class="product-info">
+                <span class="price">Цена: 1200₽</span>
+                <h3>Когтеточка</h3>
+                <p>Деревянная когтеточка с верёвочными элементами. Подходит для кошек и собак. Помогает сохранять когти в порядке.</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 6 -->
+        <div class="product-card" data-category="all dogs cats">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\6.png" alt="Игрушка">
+            <div class="product-info">
+                <span class="price">Цена: 350₽</span>
+                <h3>Игрушка корзиночка</h3>
+                <p>Мягкая корзиночка с плюшевым медведем внутри. Идеальна для игр и отдыха.</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 7 -->
+        <div class="product-card" data-category="all dogs">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\7.png" alt="Палочка">
+            <div class="product-info">
+                <span class="price">Цена: 700₽</span>
+                <h3>Палочка</h3>
+                <p>Резиновая палочка с текстурой для чистки зубов. Идеально подходит для активных игр и гигиены.</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 8 -->
+        <div class="product-card" data-category="all dogs">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\8.png" alt="Лемур">
+            <div class="product-info">
+                <span class="price">Цена: 550₽</span>
+                <h3>Лемур</h3>
+                <p>Антистресс, для активных игр, для дрессировки апорт, веревка, дразнилка</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 9 -->
+        <div class="product-card" data-category="all cats">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\9.webp" alt="Пирамида">
+            <div class="product-info">
+                <span class="price">Цена: 550₽</span>
+                <h3>Пирамида</h3>
+                <p>Интерактивная игрушка пирамидка для кошек</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 10 -->
+        <div class="product-card" data-category="all dogs cats">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\10.png" alt="Игрушка пищалка">
+            <div class="product-info">
+                <span class="price">Цена: 220₽</span>
+                <h3>Игрушка пищалка</h3>
+                <p>Забавная мышка из синтепона с пищалкой — идеальный выбор для активных игр, развития и снятия стресса у кошек, собак и грызунов</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 11 -->
+        <div class="product-card" data-category="all cats">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\11.png" alt="Игрушка с мятой">
+            <div class="product-info">
+                <span class="price">Цена: 679₽</span>
+                <h3>Игрушка с мятой</h3>
+                <p>Дразнилка с натуральной мятой — идеальна для взрослых и маленьких котиков</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 12 -->
+        <div class="product-card" data-category="all dogs cats">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\12.png" alt="Умная утка">
+            <div class="product-info">
+                <span class="price">Цена: 1 499₽</span>
+                <h3>Умная утка</h3>
+                <p>Стимулирует охотничьи инстинкты, развивает интеллект и предотвращает скуку.</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 13 -->
+        <div class="product-card" data-category="all dogs cats">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\13.png" alt="Бубенчик">
+            <div class="product-info">
+                <span class="price">Цена: 1100₽</span>
+                <h3>Бубенчик</h3>
+                <p>Яркий цвет и звук успокаивают, снимают стресс и стимулируют активность.</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 14 -->
+        <div class="product-card" data-category="all dogs">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\14.png" alt="Мячик для собак">
+            <div class="product-info">
+                <span class="price">Цена: 399₽</span>
+                <h3>Мяч для собак</h3>
+                <p>Прочный мяч с рифлёной поверхностью. Идеален для игр на улице и дома.</p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+
+        <!-- Карточка 15 -->
+        <div class="product-card" data-category="all cats">
+            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoKatalog\15.png" alt="Догонялка">
+            <div class="product-info">
+                <span class="price">Цена: 1 199₽</span>
+                <h3>Догонялка</h3>
+                <p>Стимулирует интеллект, развивает охотничьи инстинкты и снимает стресс. </p>
+                <button class="add-to-cart">Добавить в корзину</button>
+            </div>
+        </div>
+</section>
+        
+
+   <!-- Футер -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <div class="footer-logo">
+                            <img src="C:\Users\adily\OneDrive\Desktop\schappy Paws\fotoGlavnaya\logotip.png" alt="Логотип">
+                            <h3>Schappy Paws</h3>
+                        </div>
+                        <h3>Контакты</h3>
+                        <p>Номер: +7(930)0000000</p>
+                        <p>Адрес: г. Москва, Тюменская 43а</p>
+                        <p>Время работы: Пн-Сб 12:00-20:00</p>
+                        <p>Вск 12:00-18:00</p>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Навигация</h3>
+                        <p><a href="glavnaya.html">Главная</a></p>
+                        <p><a href="koshki.html">Кошки</a></p>
+                        <p><a href="sobaki.html">Собаки</a></p>
+                        <p><a href="katalog.html">Каталог</a></p>
+                      
+                        <p><a href="information.html">Информация</a></p>
+                        <p><a href="pomosh.html">Помощь</a></p>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Подписаться</h3>
+                        <p>Подпишитесь на наши обновления и будьте в курсе всех новостей о наших питомцах!</p>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">f</a>
+                            <a href="#" class="social-icon">t</a>
+                            <a href="#" class="social-icon">in</a>
+                            <a href="#" class="social-icon">ig</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    <!-- Скрипт для фильтрации (можно вынести в отдельный JS файл) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const productCards = document.querySelectorAll('.product-card');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Убираем активный класс со всех кнопок
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Добавляем активный класс текущей кнопке
+                    button.classList.add('active');
+
+                    const filter = button.dataset.filter;
+
+                    productCards.forEach(card => {
+                        if (filter === 'all') {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = card.dataset.category.includes(filter) ? 'block' : 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+﻿<Page x:Class="WpfApp4.Pages.StudentsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp4.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="700" d:DesignWidth="1200"
+      Title="Список студентов"
+      Background="#f0f4f8">
+
+	<Grid Margin="20">
+		<!-- Заголовок -->
+		<StackPanel Margin="0,0,0,20" VerticalAlignment="Top">
+			<TextBlock Text="Студенты" 
+                       FontSize="28" 
+                       FontWeight="Bold"
+                       Foreground="#1a202c"/>
+			<TextBlock Text="Управление списком студентов" 
+                       FontSize="14"
+                       Foreground="#718096"
+                       Margin="0,5,0,0"/>
+		</StackPanel>
+
+		<!-- Список -->
+		<ScrollViewer VerticalScrollBarVisibility="Auto" 
+                      Margin="0,80,0,0">
+			<ListView x:Name="LvStud" 
+                      BorderThickness="0"
+                      Background="White">
+				<ListView.ItemTemplate>
+					<DataTemplate>
+						<Border Background="White"
+                                BorderBrush="#e2e8f0"
+                                BorderThickness="1"
+                                CornerRadius="8"
+                                Margin="0,0,0,10"
+                                Padding="15">
+							<Grid>
+								<Grid.ColumnDefinitions>
+									<ColumnDefinition Width="60"/>
+									<ColumnDefinition Width="*"/>
+									<ColumnDefinition Width="Auto"/>
+								</Grid.ColumnDefinitions>
+
+								<!-- Фото с заглушкой -->
+								<Border Grid.Column="0" 
+                                        Width="50" 
+                                        Height="50" 
+                                        CornerRadius="25"
+                                        Background="#e2e8f0"
+                                        HorizontalAlignment="Center"
+                                        VerticalAlignment="Center">
+									<Image>
+										<Image.Source>
+											<Binding Path="Photo">
+												<Binding.TargetNullValue>
+													<BitmapImage UriSource="/WpfApp4;component/Image/3.png"/>
+												</Binding.TargetNullValue>
+											</Binding>
+										</Image.Source>
+									</Image>
+								</Border>
+
+								<!-- Информация -->
+								<StackPanel Grid.Column="1" 
+                                            VerticalAlignment="Center" 
+                                            Margin="15,0">
+									<StackPanel Orientation="Horizontal">
+										<TextBlock Text="{Binding Surname}" 
+                                                   FontSize="16" 
+                                                   FontWeight="Bold"
+                                                   Foreground="#2d3748"/>
+										<TextBlock Text=" " />
+										<TextBlock Text="{Binding Name}" 
+                                                   FontSize="16"
+                                                   Foreground="#4a5568"/>
+										<TextBlock Text=" " />
+										<TextBlock Text="{Binding Patronumic}" 
+                                                   FontSize="16"
+                                                   Foreground="#4a5568"/>
+									</StackPanel>
+
+									<StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+										<TextBlock Text="Дата рождения: " 
+                                                   Foreground="#718096"
+                                                   FontSize="13"/>
+										<TextBlock Text="{Binding Date_Birthday, StringFormat='{}{0:dd.MM.yyyy}'}" 
+                                                   Foreground="#4a5568"
+                                                   FontSize="13"/>
+
+										<TextBlock Text="  |  " 
+                                                   Foreground="#cbd5e0"
+                                                   FontSize="13"
+                                                   Margin="10,0"/>
+
+										<TextBlock Text="Группа: " 
+                                                   Foreground="#718096"
+                                                   FontSize="13"/>
+										<TextBlock Text="{Binding Group.Number}" 
+                                                   Foreground="#38b2ac"
+                                                   FontWeight="SemiBold"
+                                                   FontSize="13"/>
+									</StackPanel>
+								</StackPanel>
+
+								<!-- Кнопки -->
+								<StackPanel Grid.Column="2" 
+                                            Orientation="Horizontal" 
+                                            VerticalAlignment="Center">
+									<Button x:Name="BtnEdit"
+                                            Click="BtnEdit_Click"
+                                            Content="✏️ Редактировать"
+                                            Background="#48bb78"
+                                            Foreground="White"
+                                            BorderThickness="0"
+                                            Padding="15,8"
+                                            Margin="0,0,8,0"
+                                            Cursor="Hand"
+                                            FontSize="13">
+										<Button.Template>
+											<ControlTemplate TargetType="Button">
+												<Border Background="{TemplateBinding Background}"
+                                                        CornerRadius="5"
+                                                        Padding="{TemplateBinding Padding}">
+													<ContentPresenter HorizontalAlignment="Center" 
+                                                                    VerticalAlignment="Center"/>
+												</Border>
+											</ControlTemplate>
+										</Button.Template>
+										<Button.Style>
+											<Style TargetType="Button">
+												<Setter Property="Background" Value="#48bb78"/>
+												<Style.Triggers>
+													<Trigger Property="IsMouseOver" Value="True">
+														<Setter Property="Background" Value="#38a169"/>
+													</Trigger>
+												</Style.Triggers>
+											</Style>
+										</Button.Style>
+									</Button>
+
+									<Button x:Name="BtnDelete"
+                                            Click="BtnDelete_Click"
+                                            Content="🗑️ Удалить"
+                                            Background="#f56565"
+                                            Foreground="White"
+                                            BorderThickness="0"
+                                            Padding="15,8"
+                                            Cursor="Hand"
+                                            FontSize="13">
+										<Button.Template>
+											<ControlTemplate TargetType="Button">
+												<Border Background="{TemplateBinding Background}"
+                                                        CornerRadius="5"
+                                                        Padding="{TemplateBinding Padding}">
+													<ContentPresenter HorizontalAlignment="Center" 
+                                                                    VerticalAlignment="Center"/>
+												</Border>
+											</ControlTemplate>
+										</Button.Template>
+										<Button.Style>
+											<Style TargetType="Button">
+												<Setter Property="Background" Value="#f56565"/>
+												<Style.Triggers>
+													<Trigger Property="IsMouseOver" Value="True">
+														<Setter Property="Background" Value="#e53e3e"/>
+													</Trigger>
+												</Style.Triggers>
+											</Style>
+										</Button.Style>
+									</Button>
+								</StackPanel>
+							</Grid>
+						</Border>
+					</DataTemplate>
+				</ListView.ItemTemplate>
+			</ListView>
+		</ScrollViewer>
+	</Grid>
+</Page>
